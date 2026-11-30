@@ -41,7 +41,7 @@ dependencies:
   image_picker: ^1.0.7
   # Opens external links (privacy policy, terms, Play Store) from the
   # Profile screen, and the system share sheet for "Share with Friends".
-  url_launcher: ^6.3.1
+  url_launcher: ^6.3.3
   share_plus: ^10.1.0
   # AdMob — banner + interstitial. Ad unit IDs are injected at build time
   # with --dart-define (see the note in lib/core/constants/ad_config.dart);
