@@ -30,7 +30,7 @@ concurrency:
 jobs:
   preview:
     if: github.event_name != 'delete'
-    uses: Keshab1997/flutter-builder/.github/workflows/web-preview.yml@v1.18.9
+    uses: Keshab1997/flutter-builder/.github/workflows/web-preview.yml@v1.19.1
     with:
       working-directory: "."
       comment-on-pr: true
